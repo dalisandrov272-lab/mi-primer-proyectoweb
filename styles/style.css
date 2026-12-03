@@ -1,6 +1,6 @@
 @import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Satisfy&display=swap");
 h1 {
-  color: #0c0068;
+  color: #f9f900;
   font-size: 2.7rem;
   font-weight: 700;
   text-align: center;
@@ -8,7 +8,7 @@ h1 {
 
 h2,
 h3 {
-  color: #1e293b;
+  color: #f9f900;
   font-weight: 600;
 }
 
@@ -37,7 +37,7 @@ p {
 body {
   font-family: "Montserrat", sans-serif;
   line-height: 1.6;
-  background-color: #4096ba;
+  background-color: #23647e;
   color: #f8fafc;
 }
 
@@ -74,7 +74,7 @@ header {
 }
 
 .nav-ul li a, .pie-de-pagina {
-  color: #faee00;
+  color: #f3ff6f;
   font-size: 1rem;
   font-weight: 300;
 }
@@ -108,7 +108,7 @@ footer {
 }
 
 .nav-enlace {
-  color: #faee00;
+  color: #f3ff6f;
 }
 .nav-enlace:hover {
   color: #2563eb;
@@ -207,7 +207,7 @@ footer {
 }
 
 .h-tarjcor {
-  color: #4096ba;
+  color: #23647e;
 }
 
 .tarjeta-boots {
@@ -232,22 +232,22 @@ footer {
 }
 
 .btn-tarjeta {
-  background-color: #4096ba;
+  background-color: #23647e;
   color: #ffffff;
-  border: 1px solid #4096ba;
+  border: 1px solid #23647e;
   font-weight: 600;
 }
 .btn-tarjeta:hover {
   background-color: transparent;
-  color: #4096ba;
-  border-color: #4096ba;
+  color: #23647e;
+  border-color: #23647e;
 }
 
 .carrusel-contenedor {
   max-width: 900px;
   margin-left: auto;
   margin-right: auto;
-  background-color: #7e9de4;
+  background-color: #306f8a;
   border-radius: 8px;
   overflow: hidden;
 }
@@ -264,7 +264,7 @@ footer {
 }
 
 .carrusel-texto {
-  background-color: rgba(140, 163, 200, 0.7490196078);
+  background-color: rgba(68, 82, 104, 0.7490196078);
   border-radius: 8px;
   padding: 16px;
 }

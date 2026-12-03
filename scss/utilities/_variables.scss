@@ -2,20 +2,21 @@
 // Cada nombre indica a qué parte del CSS original corresponde ese valor
 
 //  Colores 
-$color-celeste: #4096ba;              // fondo del body, .btn-tarjeta y .h-tarjcor
+$color-celeste: #23647e;              // fondo del body, .btn-tarjeta y .h-tarjcor
 $color-azul-header-footer: #306f8a;   // header, footer y .horario-card
-$color-amarillo: #faee00;             // .nav-enlace, .nav-ul li a y .pie-de-pagina
+$color-amarillo: #f3ff6f;             // .nav-enlace, .nav-ul li a y .pie-de-pagina
 $color-texto-body: #f8fafc;           // color del body
 $color-texto-parrafo: #fff1e0;        // p
-$color-titulo-h1: #0c0068;            // h1
-$color-azul-oscuro: #1e293b;          // h2, h3 y fondo de .tarj-tam
+$color-titulo-h1: #f9f900;            // h1
+$color-azul-oscuro: #f9f900;          // h2 y h3
+$color-tarjeta-fondo: #1e293b;        // fondo de .tarj-tam
 $color-fondo-section: #34425533;      // fondo de section
 $color-blanco: #ffffff;               // texto de .btn-tarjeta
 $color-nav-hover: #2563eb;            // .nav-enlace:hover
 $color-nav-active: #1d4ed8;           // .nav-enlace:active
 $color-nav-focus: #38bdf8;            // outline de .nav-enlace:focus
-$color-carrusel-fondo: #7e9de4;       // .carrusel-contenedor
-$color-carrusel-texto: #8ca3c8bf;     // .carrusel-texto
+$color-carrusel-fondo: #306f8a;       // .carrusel-contenedor
+$color-carrusel-texto: #445268bf;     // .carrusel-texto
 
 // Tipografía 
 $fuente-body: "Montserrat", sans-serif;
