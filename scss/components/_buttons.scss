@@ -5,4 +5,7 @@
 // Botón personalizado de la tarjeta
 .btn-tarjeta {
   @include mixins.boton-hover-vacio(variables.$color-celeste);
+  &:hover {
+    color: variables.$color-blanco;
+  }
 }

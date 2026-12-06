@@ -248,6 +248,9 @@ footer {
   color: #23647e;
   border-color: #23647e;
 }
+.btn-tarjeta:hover {
+  color: #ffffff;
+}
 
 .carrusel-contenedor {
   max-width: 900px;
