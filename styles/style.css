@@ -55,6 +55,10 @@ article {
   padding: 19px;
 }
 
+li {
+  overflow-wrap: anywhere;
+}
+
 header {
   display: flex;
   justify-content: space-between;
@@ -111,7 +115,8 @@ footer {
   color: #f3ff6f;
 }
 .nav-enlace:hover {
-  color: #2563eb;
+  color: #ffffff;
+  text-decoration: underline;
 }
 .nav-enlace:focus {
   outline: 2px solid #38bdf8;
@@ -119,7 +124,7 @@ footer {
   border-radius: 4px;
 }
 .nav-enlace:active {
-  color: #1d4ed8;
+  color: #e0f2fe;
 }
 
 .nav-logo-link:hover {
@@ -203,11 +208,12 @@ footer {
 
 .tarj-tam {
   width: 288px;
+  max-width: 100%;
   background-color: #1e293b;
 }
 
 .h-tarjcor {
-  color: #23647e;
+  color: #f3ff6f;
 }
 
 .tarjeta-boots {
@@ -271,12 +277,6 @@ footer {
 @media (max-width: 576px) {
   .carrusel-texto p {
     font-size: 0.85rem;
-  }
-}
-
-@media (max-width: 576px) {
-  .carousel-caption h5 {
-    font-size: 1rem;
   }
 }
 

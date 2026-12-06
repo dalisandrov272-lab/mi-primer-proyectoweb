@@ -5,11 +5,12 @@
 
 .tarj-tam {
   width: variables.$ancho-tarjeta;
+  max-width: 100%;
   background-color: variables.$color-tarjeta-fondo;
 }
 
 .h-tarjcor {
-  color: variables.$color-celeste;
+  color: variables.$color-amarillo;
 }
 
 // Grid para las tarjetas de Bootstrap

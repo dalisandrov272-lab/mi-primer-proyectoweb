@@ -24,6 +24,7 @@
 
   &:hover {
     color: variables.$color-nav-hover;
+    text-decoration: underline;
   }
 
   &:focus {

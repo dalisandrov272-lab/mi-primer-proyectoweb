@@ -33,11 +33,3 @@
     }
   }
 }
-
-.carousel-caption {
-  @media (max-width: variables.$quiebre-movil) {
-    h5 {
-      font-size: variables.$tam-fuente-base;
-    }
-  }
-}

@@ -28,3 +28,8 @@ section {
 article {
   padding: variables.$espacio-19px;
 }
+
+// acortar palabras de los li  
+li {
+    overflow-wrap: anywhere;
+}
